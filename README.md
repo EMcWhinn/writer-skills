@@ -38,3 +38,7 @@ The skills are read-only: they draft text and recommendations, and the writer ma
 The process each skill supports is defined on its Confluence page, which is the source of truth. If a skill and its page disagree, follow the page.
 
 These skills were written with AI assistance (Claude Code).
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE).
