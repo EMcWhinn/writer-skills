@@ -79,6 +79,8 @@ Recommendation is one of: **Add entry**, **No entry**, or **Clarify with enginee
 
 ## Step 6. Draft entries
 
+Draft the entries in a new tab of the [API changelog review Doc](https://docs.google.com/document/d/1KaMZSJ0VRHInEsKTF_ptlVtQVeLqx0yJt36VAD1UGvU/edit), named for the release version, and copy the layout of the previous tab. The writer creates the tab and transfers the reviewed content to AEM.
+
 For each **Add entry** issue, follow the structure and terms of the current published changelog: a summary table row (change, type, affected endpoints), then a detailed entry with a specific heading, type (**Breaking**, **Enhancement**, or **Bug fix**), affected endpoints, HTTP status changes or "None", previous and new behavior, and remediation (or "No client changes required").
 
 - Use the version from the snapshot. Never publish the provisional `-next` value.
